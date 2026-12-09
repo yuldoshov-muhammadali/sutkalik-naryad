@@ -4150,3 +4150,16 @@ msgstr "Другие группы"
 
 msgid "Lavozimdagilar"
 msgstr "На должностях"
+
+# 25-bosqich: qishki bezak
+msgid "Qishki bezak"
+msgstr "Зимнее оформление"
+
+msgid ""
+"Yoqilgan: 1-dekabrdan fevral oxirigacha qor yog‘adi; 1-dekabrdan "
+"15-yanvargacha emblemada Qorbobo telpagi, gulchambar va chanada Qorbobo. "
+"Rasmiy PDF o‘zgarmaydi."
+msgstr ""
+"Включено: с 1 декабря до конца февраля идёт снег; с 1 декабря по 15 января —"
+" шапка Деда Мороза на эмблеме, гирлянда и Дед Мороз на санях. Официальный "
+"PDF не меняется."

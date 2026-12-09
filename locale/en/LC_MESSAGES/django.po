@@ -4050,3 +4050,16 @@ msgstr "Other groups"
 
 msgid "Lavozimdagilar"
 msgstr "Holding positions"
+
+# 25-bosqich: qishki bezak
+msgid "Qishki bezak"
+msgstr "Winter decoration"
+
+msgid ""
+"Yoqilgan: 1-dekabrdan fevral oxirigacha qor yog‘adi; 1-dekabrdan "
+"15-yanvargacha emblemada Qorbobo telpagi, gulchambar va chanada Qorbobo. "
+"Rasmiy PDF o‘zgarmaydi."
+msgstr ""
+"On: snow falls from 1 December to the end of February; from 1 December to 15"
+" January — Santa hat on the emblem, a garland and Santa on a sleigh. The "
+"official PDF does not change."

@@ -2,9 +2,11 @@
 <section class="relative isolate overflow-hidden bg-brand-950 text-white" aria-labelledby="hero-title" data-testid="hero">
   {% include "partials/institut_picture.html" with img_class="absolute inset-0 -z-20 h-full w-full object-cover object-top dark:brightness-[.65]" %}
   <div class="absolute inset-0 -z-10 bg-gradient-to-b from-brand-950/70 via-brand-950/75 to-brand-950/95" aria-hidden="true"></div>
+  {% if winter.snow %}{% include "partials/qish/qor.html" with flakes=winter.hero turi="banner" orqa=True %}<div class="qish-qirov" aria-hidden="true"></div>{% endif %}
+  {% if winter.festive %}{% include "partials/qish/chana.html" with yol="banner" %}{% endif %}
   <div class="mx-auto flex max-w-5xl flex-col gap-4 px-4 pb-28 pt-5 sm:flex-row sm:items-end sm:justify-between sm:pb-36 sm:pt-10">
     <div class="flex items-center gap-3 sm:gap-4">
-      <img src="{% static 'img/emblema-192.png' %}" width="80" height="80" alt="" class="h-14 w-14 shrink-0 drop-shadow-lg sm:h-20 sm:w-20" data-testid="hero-emblem">
+      <span class="qish-emblem block shrink-0"><img src="{% static 'img/emblema-192.png' %}" width="80" height="80" alt="" class="h-14 w-14 shrink-0 drop-shadow-lg sm:h-20 sm:w-20" data-testid="hero-emblem">{% if winter.festive %}{% include "partials/qish/telpak.html" %}{% endif %}</span>
       <div class="min-w-0">
         <p class="text-xs font-semibold uppercase tracking-wider text-gold-300">{% translate "Bojxona instituti" %}</p>
         <h1 id="hero-title" class="text-xl font-bold leading-tight drop-shadow sm:text-3xl">{{ title }}</h1>
