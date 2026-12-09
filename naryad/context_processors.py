@@ -4,7 +4,7 @@ from django.conf import settings
 from django.urls import reverse
 from django.utils.translation import gettext as _
 
-from . import __version__
+from . import __version__, winter
 from . import permissions as perms
 
 
@@ -52,4 +52,5 @@ def ui(request):
         "ui_role_title": perms.ROLE_TITLES.get(role, ""),
         "can": can,
         "menu": menu,
+        "winter": winter.context(),  # 25-bosqich: qishki bezak
     }

@@ -1126,6 +1126,14 @@ class Setting(models.Model):
         _lazy("og‘ir joylar"), default=default_hard_posts, blank=True,
         help_text=_lazy("Bir haftada kursant ko‘pi bilan bittasida turadi. Qizlar yotoqxonasi kirmaydi."),
     )
+    # 25-bosqich: qishki bezak (naryad/winter.py)
+    winter_decor_enabled = models.BooleanField(
+        _lazy("Qishki bezak"), default=True,
+        help_text=_lazy(
+            "Yoqilgan: 1-dekabrdan fevral oxirigacha qor yog‘adi; 1-dekabrdan 15-yanvargacha emblemada Qorbobo telpagi, "
+            "gulchambar va chanada Qorbobo. Rasmiy PDF o‘zgarmaydi."
+        ),
+    )
     updated_by = models.ForeignKey(
         settings.AUTH_USER_MODEL,
         verbose_name=_lazy("kim o‘zgartirdi"),
@@ -1151,6 +1159,9 @@ class Setting(models.Model):
     def save(self, *args, **kwargs):
         self.pk = self.SINGLETON_PK
         super().save(*args, **kwargs)
+        from naryad.winter import forget
+
+        forget()  # 25-bosqich: qishki bezak belgisi keshda — darhol yangilansin
 
     def delete(self, *args, **kwargs):
         raise ValidationError(_("Sozlamalarni o‘chirib bo‘lmaydi."))

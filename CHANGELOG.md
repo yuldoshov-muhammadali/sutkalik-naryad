@@ -2,6 +2,16 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/), versiyalar: [SemVer](https://semver.org/).
 
+## [1.16.0] — 2026-12-09
+
+25-bosqich: qishki bezak (CLAUDE.md 74-band). Naryad mantig‘i, PDF va boshqaruv paneli o‘zgarmagan.
+
+### Qo‘shildi
+- **Qor** (1-dekabr – fevral oxiri): sarlavhada va uning pastida qor uyumi, bosh sahifa bannerida, kirish sahifasida.
+- **Yangi yil** (1-dekabr – 15-yanvar): emblemalarda Qorboboning qizil telpagi, sarlavha ostida gulchambar, kirish sahifasi va bosh sahifa bannerida kiyiklar tortgan chanada Qorbobo.
+- Faqat CSS va SVG (JavaScript yo‘q); “harakatni kamaytirish” sozlamasini hurmat qiladi; Sozlamalarda “Qishki bezak” belgisi bilan o‘chiriladi (migratsiya 0023).
+- Testlar: `tests/test_qish.py` (14).
+
 ## [1.15.0] — 2026-11-16
 
 24-bosqich: almashtirishda barcha guruhlar va boshqa kurs kursanti (CLAUDE.md 73-band). Generator (algoritm) tanlovi o‘zgarmagan.

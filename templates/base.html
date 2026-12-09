@@ -13,14 +13,15 @@
   <link rel="stylesheet" href="{% static 'css/app.css' %}">
   <script src="{% static 'js/htmx-2.0.4.min.js' %}" defer></script>
   <script src="{% static 'js/app.js' %}" defer></script>
+  {% if winter.snow %}<link rel="stylesheet" href="{% static 'css/qish.css' %}">{% endif %}
 </head>
 <body class="min-h-screen bg-slate-100 text-slate-900 antialiased" hx-headers='{"X-CSRFToken": "{{ csrf_token }}"}'>
   {% block page_bg %}{% endblock %}
   <header class="relative z-30 bg-brand-900 text-white shadow">
     <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-2 gap-y-1.5 px-4 py-2.5">
       <a href="{% if ui_role %}{% url 'home' %}{% else %}{% url 'login' %}{% endif %}" class="flex min-h-[44px] min-w-0 flex-1 items-center gap-2.5 lg:flex-none" data-testid="brand">
-        <img src="{% static 'img/emblema-64.png' %}" srcset="{% static 'img/emblema-64.png' %} 1x, {% static 'img/emblema-192.png' %} 3x"
-             width="40" height="40" alt="{% translate "Davlat bojxona xizmati emblemasi" %}" class="h-10 w-10 shrink-0 drop-shadow">
+        <span class="qish-emblem block shrink-0"><img src="{% static 'img/emblema-64.png' %}" srcset="{% static 'img/emblema-64.png' %} 1x, {% static 'img/emblema-192.png' %} 3x"
+             width="40" height="40" alt="{% translate "Davlat bojxona xizmati emblemasi" %}" class="h-10 w-10 shrink-0 drop-shadow">{% if winter.festive %}{% include "partials/qish/telpak.html" %}{% endif %}</span>
         <span class="min-w-0 leading-tight">
           <span class="block font-bold tracking-wide" data-testid="site-name">{{ platform_name }}</span>
           <span class="block text-xs text-gold-200">{% translate "Bojxona instituti" %} · <span class="whitespace-nowrap">{% translate "2-kurs" %}</span></span>
@@ -48,6 +49,7 @@
       </div>
       {% endif %}
     </div>
+    {% include "partials/qish/sarlavha.html" %}
   </header>
 
   {% block hero %}{% endblock %}

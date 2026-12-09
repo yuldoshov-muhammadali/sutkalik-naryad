@@ -427,6 +427,7 @@ class SettingAdmin(admin.ModelAdmin):
             "recipient_position", "recipient_name", "course_head_position", "course_head_rank", "course_head_name",
             "course_number", "approval_lead_hours", "penalty_per_post",
             "commander_penalty_max", "commander_order_max_age_days", "commander_daily_limit",
+            "winter_decor_enabled",
         )}),
         (_lazy("Joylar navbati va og‘ir joylar (21-bosqich)"), {
             "fields": ("post_rotation_enabled", "hard_posts"),
